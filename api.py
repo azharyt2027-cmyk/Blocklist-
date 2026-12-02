@@ -488,5 +488,5 @@ if __name__ == '__main__':
     print(f"[*] Server running on port: {port}")
     print("=" * 60)
     
-    app.run(host='0.0.0.0', port=int(os.environ.get("PORT", 8080)), debug=False, threaded=True)
+    app.run(host='2001:41d0:306:277a::2417', port=5000, debug=False, threaded=True)
     
