@@ -1,2 +1,6 @@
-Flask
+flask
 requests
+requests[socks]
+PySocks
+urllib3
+certifi
